@@ -167,7 +167,7 @@ function icon(string $name, int $size = 20, string $extraClass = ''): string {
 <!-- ============================================
      ABOUT / MISSION SECTION
      ============================================ -->
-<section id="about" class="py-20 sm:py-28 relative overflow-hidden" style="background: #fff7ed;">
+<section id="about" class="py-16 sm:py-20 relative overflow-hidden" style="background: #fff7ed;">
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -269,7 +269,7 @@ function icon(string $name, int $size = 20, string $extraClass = ''): string {
 <!-- ============================================
      FEATURED PROJECTS  (Reference-style: cream bg, eyebrow + headline + description header, 4 full-bleed image cards)
      ============================================ -->
-<section id="causes" class="py-20 sm:py-28 bg-cream">
+<section id="causes" class="py-16 sm:py-20 bg-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Header: eyebrow + headline on left | description on right -->
@@ -363,7 +363,7 @@ function icon(string $name, int $size = 20, string $extraClass = ''): string {
 <!-- ============================================
      OUR WORKS  (masonry gallery)
      ============================================ -->
-<section class="py-20 sm:py-28 bg-cream">
+<section class="py-16 sm:py-20 bg-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Header -->
@@ -503,14 +503,14 @@ $faqs = [
     ],
 ];
 ?>
-<section id="faq" class="py-24 sm:py-32 bg-white">
+<section id="faq" class="py-16 sm:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <!-- Two-column layout: left = intro, right = accordion list -->
+        <!-- Two-column layout: left = intro, right = accordion -->
         <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
 
-            <!-- LEFT: Sticky intro (label + headline + subtext) -->
-            <div class="lg:col-span-5 lg:sticky lg:top-28" data-aos="fade-up">
+            <!-- LEFT: Intro -->
+            <div class="lg:col-span-5">
                 <div class="inline-flex items-center gap-2 mb-6">
                     <span class="w-2 h-2 rounded-full bg-saffron-500"></span>
                     <span class="text-xs font-bold tracking-widest uppercase text-forest-700">FAQS</span>
@@ -524,14 +524,14 @@ $faqs = [
             </div>
 
             <!-- RIGHT: Accordion list -->
-            <div class="lg:col-span-7 space-y-4 sm:space-y-5" id="faq-list" data-aos="fade-up" data-aos-delay="100">
+            <div class="lg:col-span-7 space-y-4 sm:space-y-5" id="faq-list">
                 <?php foreach ($faqs as $i => $f): ?>
                 <details class="faq-item group bg-cream rounded-2xl border-2 border-transparent transition-all duration-300 open:bg-white open:border-forest-900 open:shadow-lg" <?= $i === 0 ? 'open' : '' ?>>
                     <summary class="faq-summary flex items-center justify-between gap-4 px-6 sm:px-8 py-6 sm:py-7 cursor-pointer list-none transition-colors duration-300">
-                        <h3 class="font-serif text-lg sm:text-xl lg:text-xl font-bold text-forest-950 leading-snug pr-2">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-forest-950 leading-snug pr-2">
                             <?= htmlspecialchars($f['q']) ?>
                         </h3>
-                        <span class="faq-chevron flex-shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-forest-100 flex items-center justify-center text-forest-900 transition-all duration-300 group-open:bg-forest-900 group-open:text-cream group-open:rotate-180">
+                        <span class="faq-chevron flex-shrink-0 w-10 h-10 rounded-full bg-white border border-forest-100 flex items-center justify-center text-forest-900 transition-all duration-300 group-open:bg-forest-900 group-open:text-cream group-open:rotate-180">
                             <?= icon('chevron-down', 20) ?>
                         </span>
                     </summary>
@@ -543,13 +543,13 @@ $faqs = [
                 </details>
                 <?php endforeach; ?>
 
-                <!-- Bottom helper: still have questions? -->
-                <div class="mt-12 sm:mt-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 pt-4" data-aos="fade-up" data-aos-delay="200">
+                <!-- Bottom helper -->
+                <div class="mt-12 sm:mt-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 pt-4">
                     <p class="text-base text-forest-600 flex items-center gap-2">
                         <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-saffron-100 text-saffron-700 flex-shrink-0">
                             <?= icon('help-circle', 16) ?>
                         </span>
-                        Still have questions? We&rsquo;re happy to help.
+                        Still have questions? We're happy to help.
                     </p>
                     <a href="#donate" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 border-forest-900 text-forest-900 text-base font-semibold hover:bg-forest-900 hover:text-cream transition-all duration-300">
                         Get in touch
@@ -563,47 +563,34 @@ $faqs = [
     </div>
 </section>
 
-<!-- ============================================
-     ACHIEVEMENTS SECTION
-     ============================================ -->
-<?php require_once __DIR__ . '/includes/achievements.php'; ?>
-
 <?php require_once __DIR__ . '/includes/footer.php'; ?>
 
 <script>
-// Achievement Modal Functions
-function openAchievementModal(img, title, desc) {
-    const modal = document.getElementById('achievement-modal');
-    const modalImg = document.getElementById('modal-image');
-    const modalTitle = document.getElementById('modal-title');
-    const modalDesc = document.getElementById('modal-desc');
-
-    modalImg.src = img;
-    modalTitle.textContent = title;
-    modalDesc.textContent = desc;
-
-    modal.classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeAchievementModal() {
-    const modal = document.getElementById('achievement-modal');
-    modal.classList.add('hidden');
-    document.body.style.overflow = '';
-}
-
-// Close modal on Escape key
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        closeAchievementModal();
-    }
+// Initialize AOS
+document.addEventListener('DOMContentLoaded', function() {
+    AOS.init({
+        duration: 800,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 120
+    });
 });
 
-// Initialize Achievement Slider
+// Mobile menu toggle
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+if (mobileMenuBtn && mobileMenu) {
+    mobileMenuBtn.addEventListener('click', function() {
+        mobileMenu.classList.toggle('hidden');
+    });
+}
+
+// Initialize Swiper for About section
 document.addEventListener('DOMContentLoaded', function() {
-    const achievementSwiper = new Swiper('.achievement-swiper', {
+    new Swiper('.about-swiper', {
         slidesPerView: 1,
-        spaceBetween: 20,
+        spaceBetween: 30,
         loop: true,
         autoplay: {
             delay: 5000,
@@ -611,10 +598,10 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         breakpoints: {
             640: {
-                slidesPerView: 2,
+                slidesPerView: 1,
             },
             1024: {
-                slidesPerView: 3,
+                slidesPerView: 1,
             },
         },
         pagination: {

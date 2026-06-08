@@ -8,7 +8,7 @@ $year = date('Y');
 ?>
 
     <!-- Main Footer -->
-    <footer class="relative bg-forest-900 text-forest-100 overflow-hidden pt-32 pb-20">
+    <footer class="relative bg-forest-900 text-forest-100 overflow-hidden pt-40 pb-20">
         <!-- Subtle background pattern -->
         <div class="absolute inset-0 opacity-5">
             <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -24,26 +24,17 @@ $year = date('Y');
         <!-- Decorative gradient accent -->
         <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-saffron-500 to-transparent opacity-30"></div>
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative max-w-7xl pt-20 mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
 
                 <!-- Brand column -->
                 <div class="lg:col-span-1">
                     <a href="index.php" class="inline-flex items-center gap-3 mb-6 group">
-                        <div class="relative">
-                            <div class="absolute -inset-0.5 bg-gradient-to-br from-saffron-400 to-saffron-600 rounded-2xl blur opacity-30 group-hover:opacity-50 transition duration-500"></div>
-                            <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-saffron-500 to-saffron-700 flex items-center justify-center shadow-lg">
-                                <svg viewBox="0 0 24 24" class="w-7 h-7 text-cream" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 2L4 7v10l8 5 8-5V7l-8-5z" />
-                                    <path d="M12 22V12" />
-                                    <path d="M4 7l8 5 8-5" />
-                                </svg>
-                            </div>
-                        </div>
-                        <div>
+                        <img src="assets/img/aarohan-logo.png" alt="Aarohan Foundation" class="h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105 brightness-0 invert " />
+                        <!-- <div>
                             <h3 class="font-serif text-2xl font-bold text-cream leading-none tracking-tight">Aarohan</h3>
                             <p class="text-[11px] tracking-wider uppercase text-saffron-400 font-medium mt-0.5 opacity-80">Rising Together</p>
-                        </div>
+                        </div> -->
                     </a>
 
                     <p class="text-forest-400 leading-relaxed mb-6 text-sm">
@@ -274,3 +265,5 @@ $year = date('Y');
         <!-- Decorative bottom accent -->
         <div class="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-saffron-500 to-transparent opacity-30"></div>
     </footer>
+</body>
+</html>

@@ -36,6 +36,9 @@ $pageDescription ??= 'Aarohan is a non-profit organization dedicated to educatio
         .bg-white { background: #fff !important; }
         .font-serif { font-family: Georgia, serif; }
         .font-sans { font-family: 'Inter', system-ui, sans-serif; }
+
+        /* Fallback for AOS - make all animated content visible by default */
+        [data-aos] { opacity: 1 !important; }
     </style>
 
     <!-- Google Fonts: non-blocking, display=swap so text shows immediately -->
@@ -50,6 +53,10 @@ $pageDescription ??= 'Aarohan is a non-profit organization dedicated to educatio
 
     <!-- Favicon: water-droplet to match the PureFlow-inspired branding -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z'/%3E%3C/svg%3E" />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
 
     <!-- Swiper (carousel) — for the About-section image slider -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
